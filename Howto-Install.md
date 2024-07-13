@@ -4,7 +4,7 @@
 
 # Create Release and Upload to Webserver (1st time only)
 * Create a directory, let's call it \<BaseDir\>
-* Open a (MinGW)-shell and cd to <BaseDir>
+* Open a (MinGW)-shell and cd to \<BaseDir\>
 * enter: git clone https://github.com/EyeLogicTech/bnote.git
 * enter: cd bnote
 * enter: cd BNote-Releases
@@ -13,7 +13,7 @@
   * find the output in folder tmp
 
 Note: Unfortunately, the "vendor" directory is missing. I have no clue where it came from in the public BNote releases, so just copy it from one of the original releases:
-* Open zip file: <BaseDir>\BNote-Releases\BNote\Major\bnote_release-400.zip
+* Open zip file: \<BaseDir\>\BNote-Releases\BNote\Major\bnote_release-400.zip
 * extract the folder BNote\vendor to <BaseDir>\BNote-Releases\tmp\BNote
 
 Upload everything in <BaseDir>\BNote-Releases\tmp to your web server.
