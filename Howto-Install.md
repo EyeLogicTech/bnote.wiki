@@ -19,8 +19,8 @@ Note: Unfortunately, the "vendor" directory is missing. I have no clue where it 
 Upload everything in \<BaseDir\>\BNote-Releases\tmp to your web server.
 
 # Copy files to Webserver (on updates)
-When the database changes, you do not need to make a new release as explained in the previous section. It is sufficient to copy the modified files from <BaseDir>\BNote to the web server.
+When the database changes, you do not need to make a new release as explained in the previous section. It is sufficient to copy the modified files from \<BaseDir\>\BNote to the web server.
 
 # Configure BNote on Webserver
-After all files are copied, open a browser and navigate to <URL of your server>/install.php
+After all files are copied, open a browser and navigate to \<URL of your server\>/install.php
 Answer all questions.
