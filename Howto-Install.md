@@ -9,8 +9,8 @@
 * enter: cd bnote
 * enter: cd BNote-Releases
 * enter: ./build.sh 4.0.3
-* * (replace 4.0.3 by the version number you want to build)
-* * find the output in folder tmp
+** (replace 4.0.3 by the version number you want to build)
+** find the output in folder tmp
 
 Note: Unfortunately, the "vendor" directory is missing. I have no clue where it came from in the public BNote releases, so just copy it from one of the original releases:
 * Open zip file: <BaseDir>\BNote-Releases\BNote\Major\bnote_release-400.zip
