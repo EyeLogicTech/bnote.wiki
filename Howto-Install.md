@@ -3,7 +3,7 @@
 * Local PC with git installed, if on Windows also install a Unix shell, e.g. MinGW
 
 # Create Release and Upload to Webserver (1st time only)
-* Create a directory, let's call it <BaseDir>
+* Create a directory, let's call it \<BaseDir\>
 * Open a (MinGW)-shell and cd to <BaseDir>
 * enter: git clone https://github.com/EyeLogicTech/bnote.git
 * enter: cd bnote
