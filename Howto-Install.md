@@ -24,3 +24,27 @@ When the database changes, you do not need to make a new release as explained in
 # Configure BNote on Webserver
 After all files are copied, open a browser and navigate to \<URL of your server\>/install.php
 Answer all questions.
+
+# Special Configuration for Bancanta
+The official BNote scripts are altered by Bancanta to include a new module "Stimmbildung". The following data is required by that module, it needs to be set up manually in the databse:
+
+* table 'module'
+  * add row (36,'Stimmbildung','people-fill','main');
+* new tables:
+  *	create table stimmbildung_slots (
+		id INT(11) PRIMARY KEY AUTO_INCREMENT,
+		name VARCHAR(255) NOT NULL
+	);
+  *	create table stimmbildung_config (
+		id INT(11) PRIMARY KEY AUTO_INCREMENT,
+		name VARCHAR(64) NOT NULL,
+		intval INT(11)
+	);
+* new contact groups:
+  * Stimmbildung
+  * Stimmbildung Admin
+* added custom fields (can be done in setup screen when logged in as Admin):
+  * techname=stimmbildung_slot, txtdefsingle=Stimmbildung Slot, txtdefplural=Stimmbildung Slot, fieldtype=INT, otype=c, public_field=0
+  * techname=stimmbildung_done, txtdefsingle=war in Stimmbildung, txtdefplural=war in Stimmbildung, fieldtype=BOOLEAN, otype=c, public_field=0
+  * techname=stimmbildung_alone, txtdefsingle=Alleine in Stimmbildung, txtdefplural=Alleine in Stimmbildung, fieldtype=BOOLEAN, otype=c, public_field=0
+  * techname=stimmbildung_rehearsal, txtdefsingle=Stimmbildung findet statt, txtdefplural=Stimmbildung findet statt, fieldtype=BOOLEAN, otype=r, public_field=1
